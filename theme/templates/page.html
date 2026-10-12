@@ -138,4 +138,10 @@
     defer
     data-no-optimize
 ></script>
+{# Shared Nectar survey invitation (nectar-survey); its config decides when a
+   survey is open. Logged-in users only, hence the guard. #}
+{% if user %}
+<script type="module" src="https://survey.rc.nectar.org.au/nectar-survey.js"></script>
+<nectar-survey service="ARDC Jupyter Notebook Service"></nectar-survey>
+{% endif %}
 {% endblock %}
