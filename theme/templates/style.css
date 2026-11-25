@@ -81,6 +81,33 @@ a:active,
   cursor:  pointer !important;
 }
 
+/* ARDC Design System Container Breakpoints: (lg: 1024px, xl: 1280px, xxl: 1440px) */
+
+/* sm and md are not in the map: cancel the stock 540px and 720px caps */
+@media (min-width: 576px) {
+  .container, .container-sm, .container-md {
+    max-width: none;
+  }
+}
+
+@media (min-width: 992px) {
+  .container, .container-sm, .container-md, .container-lg {
+    max-width: 1024px;
+  }
+}
+
+@media (min-width: 1200px) {
+  .container, .container-sm, .container-md, .container-lg, .container-xl {
+    max-width: 1280px;
+  }
+}
+
+@media (min-width: 1400px) {
+  .container, .container-sm, .container-md, .container-lg, .container-xl, .container-xxl {
+    max-width: 1440px;
+  }
+}
+
 .btn {
   display: inline-block;
   margin-bottom: 0;
@@ -199,7 +226,7 @@ a.btn {
 .btn-primary {
   color: #000;
   background-color: #f8b20e;
-  border-color: #f8b20e;
+  border-color: #aa5a07;
 }
 
 .btn-primary:after {
@@ -513,30 +540,30 @@ fieldset[disabled] .btn-warning.focus {
 
 .btn-danger {
   color: #fff !important;
-  background-color: #dc1770 !important;
-  border-color: #dc1770 !important;
+  background-color: #d30000 !important;
+  border-color: #d30000 !important;
 }
 
 .btn-danger:focus,
 .btn-danger.focus {
   color: #fff !important;
-  background-color: #ae1259 !important;
-  border-color: #680b35 !important;
+  background-color: #b30000 !important;
+  border-color: #a90000 !important;
 }
 
 .btn-danger:hover {
   color: #fff !important;
-  background-color: #ae1259 !important;
-  border-color: #a41154 !important;
+  background-color: #b30000 !important;
+  border-color: #a90000 !important;
 }
 
 .btn-danger:active,
 .btn-danger.active,
 .open>.btn-danger.dropdown-toggle {
   color: #fff !important;
-  background-color: #ae1259 !important;
+  background-color: #b30000 !important;
   background-image: none;
-  border-color: #a41154 !important;
+  border-color: #a90000 !important;
 }
 
 .btn-danger:active:hover,
@@ -549,8 +576,8 @@ fieldset[disabled] .btn-warning.focus {
 .open>.btn-danger.dropdown-toggle:focus,
 .open>.btn-danger.dropdown-toggle.focus {
   color: #fff !important;
-  background-color: #8d0f48 !important;
-  border-color: #680b35 !important;
+  background-color: #b30000 !important;
+  border-color: #a90000 !important;
 }
 
 .btn-danger.disabled:hover,
@@ -562,12 +589,12 @@ fieldset[disabled] .btn-warning.focus {
 fieldset[disabled] .btn-danger:hover,
 fieldset[disabled] .btn-danger:focus,
 fieldset[disabled] .btn-danger.focus {
-  background-color: #dc1770 !important;
-  border-color: #dc1770 !important;
+  background-color: #d30000 !important;
+  border-color: #d30000 !important;
 }
 
 .btn-danger .badge {
-  color: #dc1770 !important;
+  color: #d30000 !important;
   background-color: #fff !important;
 }
 
@@ -639,7 +666,7 @@ fieldset[disabled] .btn-danger.focus {
 .btn-jupyter {
   color: #000;
   background-color: #f8b20e;
-  border-color: #f8b20e;
+  border-color: #aa5a07;
 }
 
 .btn-jupyter:after {
@@ -1385,7 +1412,7 @@ ul.list-bullet li:before {
 .main.container {
   padding-top: 60px;
   padding-bottom: 60px;
-  max-width: 100%;
+  /* max-width: 100%; Note sure why this was added? - DM */
 }
 
 .svg-img {
@@ -1393,7 +1420,7 @@ ul.list-bullet li:before {
 }
 
 section.welcome {
-  width:  100%;
+  width: 100%;
   overflow: hidden;
 }
 
